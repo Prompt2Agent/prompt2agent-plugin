@@ -1,0 +1,12 @@
+{
+  "name": "prompt2agent",
+  "description": "Build Prompt2Agent workflows from your own coding agent.",
+  "owner": { "name": "Prompt2Agent" },
+  "plugins": [
+    {
+      "name": "prompt2agent",
+      "source": "./prompt2agent",
+      "description": "Build, run and debug Prompt2Agent workflows, tools and dashboards."
+    }
+  ]
+}

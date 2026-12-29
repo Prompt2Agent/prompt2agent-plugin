@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prompt2agent": {
+      "type": "http",
+      "url": "https://mcp.prompt2agent.app/servers/prompt2agent/mcp"
+    }
+  }
+}

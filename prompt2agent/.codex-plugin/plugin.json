@@ -1,0 +1,16 @@
+{
+  "name": "prompt2agent",
+  "version": "0.1.0",
+  "description": "Build, run and debug Prompt2Agent workflows, tools and dashboards.",
+  "author": {
+    "name": "Prompt2Agent"
+  },
+  "homepage": "https://www.prompt2agent.app",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Prompt2Agent",
+    "shortDescription": "Build AI workflows with your own coding agent",
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "prompt2agent",
+  "version": "0.1.0",
+  "description": "Build, run and debug Prompt2Agent workflows, tools and dashboards.",
+  "author": {
+    "name": "Prompt2Agent"
+  },
+  "homepage": "https://www.prompt2agent.app"
+}
