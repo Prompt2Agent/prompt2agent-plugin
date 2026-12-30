@@ -4,8 +4,6 @@ Build [Prompt2Agent](https://www.prompt2agent.app) workflows, tools and dashboar
 agent. The conversation runs on your Claude or Codex subscription. Running a workflow uses your
 organization's own model keys or connected machines.
 
-> **Opening soon.** You can install the plugin now. Signing in works once the server opens.
-
 ## Claude Code
 
 ```sh
